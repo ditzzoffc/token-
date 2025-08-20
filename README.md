@@ -1,2 +1,0 @@
-# token-
-database token telegram
